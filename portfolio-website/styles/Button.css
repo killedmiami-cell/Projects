@@ -1,0 +1,56 @@
+.button {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+
+.button-primary {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  box-shadow: 0 0 10px rgba(106, 17, 203, 0.5), 0 0 20px rgba(37, 117, 252, 0.5);
+}
+
+.button-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(106, 17, 203, 0.7), 0 0 25px rgba(37, 117, 252, 0.7);
+}
+
+.button-secondary {
+  background: linear-gradient(to right, #fc2575, #ff6b00);
+  box-shadow: 0 0 10px rgba(252, 37, 117, 0.5), 0 0 20px rgba(255, 107, 0, 0.5);
+}
+
+.button-secondary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(252, 37, 117, 0.7), 0 0 25px rgba(255, 107, 0, 0.7);
+}
+
+.button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 300%;
+  height: 300%;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  transition: all 0.7s ease;
+  transform: translate(-50%, -50%) scale(0);
+  z-index: 0;
+}
+
+.button:hover::before {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.button span {
+  position: relative;
+  z-index: 1;
+}
+

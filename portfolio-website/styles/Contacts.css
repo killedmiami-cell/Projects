@@ -1,0 +1,93 @@
+.contacts-section {
+  padding: 8rem 2rem;
+  background-color: #502c2c;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.contacts-section .container {
+  max-width: 1200px;
+  width: 100%;
+}
+
+.contact-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.contact-info,
+.contact-form-wrapper {
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+  background: #5b3131;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(129, 73, 73, 0.3);
+}
+
+.contact-info h3,
+.contact-form-wrapper h3 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #a770ef;
+  text-align: center;
+}
+
+.contact-info p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  color: #cccccc;
+  text-align: center;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-list li {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  color: #e0e0e0;
+  display: flex;
+  align-items: center;
+}
+
+.contact-list li i {
+  margin-right: 10px;
+  color: #ffb56b;
+  font-size: 1.3rem;
+}
+
+.contact-list li a {
+  color: #e0e0e0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-list li a:hover {
+  color: #a770ef;
+}
+
+@media (max-width: 768px) {
+  .contact-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-info,
+  .contact-form-wrapper {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+

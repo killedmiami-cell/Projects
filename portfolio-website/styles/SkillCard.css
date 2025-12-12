@@ -1,0 +1,27 @@
+.skill-card {
+  background: linear-gradient(135deg, #1e3a8a, #0c4a6e);
+  border-radius: 10px;
+  padding: 1.5rem;
+  text-align: center;
+  color: white;
+  box-shadow: 0 5px 15px rgba(147, 91, 91, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  min-width: 150px;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(164, 101, 101, 0.3);
+}
+
+.skill-title {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.skill-level {
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
